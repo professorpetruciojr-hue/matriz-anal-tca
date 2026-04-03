@@ -61,6 +61,11 @@ O corpus documental é composto por:
 * Manuais adotados no Colégio Pedro II e instituições congêneres;
 * Narrativas históricas escolares vinculadas ao Segundo Reinado e à transição republicana.
 
+Este repositório articula-se com um ambiente externo de análise e síntese:
+
+https://notebooklm.google.com/notebook/3ff36262-9fec-4cd9-ab3c-fe19787a05cf 
+
+
 Tais fontes são analisadas enquanto artefatos discursivos e instrumentos políticos, inseridos no contexto de consolidação da identidade nacional e da ordem estatal brasileira.
 
 
